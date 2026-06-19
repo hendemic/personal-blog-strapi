@@ -16,7 +16,7 @@
     "@strapi/provider-upload-cloudinary": "^5.12.4",
     "@strapi/strapi": "^5.12.4",
     "@strapi/upgrade": "^5.12.4",
-    "pg": "8.11.3",
+    "pg": "8.22.0",
     "react": "^18.0.0",
     "react-dom": "^18.0.0",
     "react-router-dom": "^6.0.0",
